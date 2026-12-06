@@ -1,0 +1,1752 @@
+{
+  "title": "Behavioral & Experimental Economics Weekly",
+  "weekOf": "2026-12-06",
+  "publishDate": "2026-12-06",
+  "issueNumber": 16,
+  "intro": {
+    "kicker": "Editor's Note",
+    "text": "This week we tracked 84 papers across major economics and related journals."
+  },
+  "papers": [
+    {
+      "title": "Central Bank Digital Currency and Banking Choices",
+      "authors": [
+        "Jiaqi Li",
+        "Andrew Usher",
+        "Yu Zhu"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-12-03",
+      "doi": "10.1287/mnsc.2025.02581",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2025.02581?af=R",
+      "abstract": "How would households allocate their liquid assets between a central bank digital currency (CBDC) and bank deposits, and to what extent would a CBDC crowd out bank deposits? By developing and estimating a structural model, we find that two non-price design attributes are important determinants of CBDC adoption and deposit crowding out: interoperability with banks, which allows CBDC holders to manage financial products offered by participating banks through a unified interface, and access to a network of service locations. CBDC design also has distributional consequences; service locations raise adoption and surplus more for rural households, whereas remuneration matters more for high-income households. Finally, a relatively high CBDC holding limit can substantially reduce deposit crowding out while only modestly reducing depositor welfare.\n This paper was accepted by Will Cong, finance.\n Funding: Y. Zhu acknowledges support from the Natural Science Foundation of China [Grant 72192801].\n Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02581 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Invitation to Search or Purchase? Optimal Multiattribute Advertising",
+      "authors": [
+        "Yunfei (Jesse) Yao"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-12-02",
+      "doi": "10.1287/mnsc.2024.07404",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.07404?af=R",
+      "abstract": "When considering whether to buy a product, consumers often evaluate different attributes of it. This learning process requires time and effort, incurring costs for the consumer. To encourage consumers to either purchase the product or continue seeking information instead of abandoning their search, firms may provide information through advertising. This paper studies the firm’s optimal choice of advertising content and the role of advertising for a two-attribute product. If the firm advertises one attribute, the consumer faces a one-dimensional search problem because she is uncertain about only the other attribute. If the firm does not advertise, the consumer faces a two-dimensional search problem because she is uncertain about both attributes. Given the consumer’s search strategy under different advertising strategies, we characterize the optimal advertising strategy. The firm does not advertise if the consumer’s prior beliefs about both attributes are extreme. No advertising serves as an invitation to search when the belief is high and as an invitation to purchase when the belief is very high. Otherwise, it advertises the better attribute if the consumer is optimistic enough about the worse attribute and advertises the worse attribute if the consumer is less optimistic about it. In such cases, the role of advertising is nonmonotonic in the belief because of different binding incentives of the firm in different belief regions.\n This paper was accepted by Dmitri Kuksov, marketing.\n Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.07404 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Telemedicine for Inclusive Care: Remedy for Socioeconomic Health Disparities?",
+      "authors": [
+        "Nur Sunar",
+        "Bradley R. Staats"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-12-02",
+      "doi": "10.1287/mnsc.2023.04262",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2023.04262?af=R",
+      "abstract": "In the United States, telemedicine use increased dramatically, primarily because of regulatory flexibilities introduced during the COVID-19 pandemic. However, these flexibilities were temporary, and many have either expired or are set to expire in the near future. Policymakers must therefore decide whether to keep telemedicine as a viable healthcare delivery channel for millions of Americans. Our paper develops important guidelines on this pressing issue. Reducing health disparities across socioeconomic backgrounds, thereby enhancing health equity, is the main objective of any public health policy. Telemedicine is generally seen as an important tool to reduce health disparities because it improves access to care by eliminating transportation barriers. This benefit is believed to be prominent especially when technology access disparities are minimal. However, we find that even in the absence of such digital disparities, introducing telemedicine can exacerbate health disparities between high- and low-income patients for certain population structures. We show that this unintended consequence holds in stronger sense (in a larger parameter set) when digital disparities are present, and it does not disappear even if the policymaker uses telemedicine-related payment levers to minimize health disparities. We find that while improving telemedicine quality can be a remedy for some population structures, it, interestingly, backfires for some others by worsening health disparities. Our analysis establishes that allowing providers to accept or reject insurance based on the healthcare delivery channel could help reduce telemedicine-driven health disparities. Using detailed U.S. data, our numerical study demonstrates that our results emerge across a wide range of practical scenarios.\n This paper was accepted by Jeannette Song, operations management.\n Supplemental Material: The electronic companion and data files are available at https://doi.org/10.1287/mnsc.2023.04262 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Bonuses, Buy-Outs, and Worker Sorting in the Public Sector: Evidence from the U.S. Military",
+      "authors": [
+        "Christina Patterson",
+        "Jonathan B. Petkun",
+        "William Skimmyhorn"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-12-01",
+      "doi": "10.1287/mnsc.2025.03138",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2025.03138?af=R",
+      "abstract": "Constrained in their flexibility to hire and fire personnel, public sector organizations must pay close attention to employee retention. With few other options at their disposal, managers frequently use cash bonuses to incentivize retention or buy-out offers to incentivize exit. Both policies are known to be effective at achieving quantitative staffing goals, but how do such policies affect worker sorting? We develop a model of public employee retention to show that the marginal effect of cash retention incentives is theoretically nonmonotone in ability and that predicting which workers are likely to be most responsive requires empirical investigation. We then leverage administrative data and quasi-random exposure to both lump-sum bonuses and early retirement buy-outs in the U.S. Army to estimate their effects on the quality of retained workers. We find that low-ability soldiers are relatively more responsive to both lump-sum bonuses and early retirement offers, and both effects are large enough to meaningfully alter the organization’s average ability profile. We provide suggestive evidence that differences in financial liquidity, time preferences, and individual taste for service may help explain the observed patterns of selection.\n This paper was accepted by Marie Claire Villeval, behavioral economics and decision analysis.\n Funding: C. Patterson acknowledges financial support from the Alfred P. Sloan Foundation Pre-doctoral Fellowship on the Economics of an Aging Workforce. All views, opinions, and interpretations are those of the authors and do not represent the views or official positions of the United States Military Academy, the United States Army, or the Department of War.\n Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.03138 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?",
+      "authors": [
+        "Jiayi Lai",
+        "Liang Xu",
+        "Xin Fang",
+        "Tinglong Dai"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-12-01",
+      "doi": "10.1287/mnsc.2024.08402",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.08402?af=R",
+      "abstract": "Artificial intelligence (AI) enables products that keep improving after market entry and whose performance remains difficult for users and regulators to verify even in use. This combination poses a regulatory problem: how should regulators govern postapproval changes when additional review can impede improvement, yet relaxed oversight may invite misreporting or noncompliance? Motivated by the U.S. Food and Drug Administration’s Predetermined Change Control Plan for AI-enabled medical devices, we develop a two-stage game-theoretic model that compares a conventional pathway, under which postlaunch updates require reclearance, with a streamlined pathway, under which prespecified updates can proceed without additional review. Our analysis focuses on products that are both adaptive (capable of postlaunch improvement) and credence-like (whose true performance is difficult to observe). We identify a counterintuitive “Goldilocks zone” in which streamlined oversight yields higher user welfare: when improvement potential is moderate, or when it is high and regulatory detection capability is moderate. The mechanism is dynamic: allowing prespecified updates to proceed without reclearance raises the return to postlaunch improvement and, because initial approval controls access to that update opportunity, can also strengthen the incentives for truthful reporting at launch. In contrast, when improvement potential is high and detection capability is strong, reclearance remains the preferred approach because it deters and detects postlaunch noncompliance without unduly slowing beneficial updates. The analysis identifies when regulatory flexibility complements rather than compromises oversight and provides a framework for designing approval pathways for adaptive, credence-like products such as those enabled by AI.\n This paper was accepted by Stylianos Kavadias, entrepreneurship and innovation.\n Funding: T. Dai acknowledges partial financial support from a Johns Hopkins University Discovery Award (2022–2025), “Purposeful Design for AI-Augmented Healthcare: Harnessing Physician-in-the-Loop Systems to Improve the Patient Journey.” X. Fang acknowledges support from the Maritime and Port Authority Research Fellowship at the Lee Kong Chian School of Business, Singapore Management University. J. Lai acknowledges support from the Presidential Doctoral Fellowship and Impact Doctoral Fellowship awarded by the College of Graduate Research Studies at Singapore Management University.\n Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2024.08402 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Strategic Uncertainty and Probabilistic Sophistication",
+      "authors": [
+        "Masaki Aoyagi",
+        "Takehito Masuda",
+        "Naoko Nishimura"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-12-01",
+      "doi": "10.1287/mnsc.2024.08816",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.08816?af=R",
+      "abstract": "This paper uses novel laboratory experiments to study subjects’ assessment of uncertainty resulting from the play of stag hunt and prisoners’ dilemma games by other subjects. We find that the mean reported likelihood of each coordination profile of the games is roughly the same as that of the individual action choice constituting that profile. Furthermore, nearly half of the subjects violate the monotonicity of probability by reporting a strictly higher likelihood for the profile than for the constituent individual action choice. The result contrasts sharply with the individuals’ reported likelihood for the similar events defined by the colors of balls taken from Ellsberg urns, and suggests the impact of preferences over the payoff outcomes on the assessment of uncertainty.\n This paper was accepted by Yuval Rottenstreich, behavioral economics and decision analysis.\n Funding: This work was supported by the International Joint Research Promotion Program of Osaka University, the Japan Society for the Promotion of Science [Grants 15H03328, 15H05728, 15K13006, 16H03597, 17K13701, 20H05631, 22H00830, 23K22102, 23530216, 24330064, 21K18429, and 24K04782], and the Joint Usage/Research Center at Institute of Social and Economic Research (ISER), Osaka University\n Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.08816 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Can Customer Ratings Be Discrimination Amplifiers? Evidence from a Gig Economy Platform",
+      "authors": [
+        "Fei Teng",
+        "Tristan L. Botelho",
+        "K. Sudhir"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-11-30",
+      "doi": "10.1287/mnsc.2024.04384",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.04384?af=R",
+      "abstract": "This paper investigates whether rating systems generate discriminatory spillovers and act as “discrimination amplifiers.” When platforms display aggregated customer ratings, these “quality metrics” also serve as anchors for future evaluations. Because they embed ratings from biased customers, displayed averages memorialize past discrimination, transmitting it to otherwise unbiased customers and amplifying bias among discriminatory ones. We formalize this mechanism using a stylized analytical model and test it with data from an online labor platform. Allowing for unobserved heterogeneity, we identify three customer segments: a neutral segment and two biased segments: one that cancels more minority-accepted jobs and another that both cancels more and rates minorities lower. All segments are impacted strongly by displayed ratings. Customer discrimination generates a rating gap of 36.1% and an estimated earnings gap via job loss of 5.2% between minority and majority workers. Notably, the unbiased segment produces discriminatory outcomes through spillovers. Adjusting displayed ratings reduces the gaps by mitigating the spillovers to the unbiased segment and amplification of the biased segments, but aggregate rating and earnings disparities persist because biased segments constitute a large share of the market.\n This paper was accepted by Raphael Thomadsen, marketing.\n Funding: This research is supported by the National University of Singapore [Start up Grant WBS A-0010198-00-00]. Any opinions, findings and conclusions or recommendations expressed in this material are those of the authors and do not reflect the views of the Ministry of Education, Singapore.\n Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.04384 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Data-Innovation Complementarity and Firm Growth",
+      "authors": [
+        "Anastassia Fedyk",
+        "Orlando Gomes",
+        "Roxana Mihet",
+        "Kumar Rishabh"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-11-30",
+      "doi": "10.1287/mnsc.2025.05255",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2025.05255?af=R",
+      "abstract": "Data are productive only when firms possess the complementary capabilities needed to secure, process, and redeploy them across activities. We study one such capability: data-innovation complementarity, defined as the extent to which data-security specialists are embedded in a firm’s nonsecurity R&D teams. Using inventor-level patent data, we measure this integration and exploit staggered adoption of U.S. Data Breach Notification Laws, which raise the cost of mishandling personal data. High-complementarity firms respond by increasing patenting, including product, process, and AI innovation, and largely avoid the postregulatory contraction in assets and market value observed among low-complementarity firms. Mechanism tests show that both groups increase attention to data security, but only high-complementarity firms redeploy security specialists and reuse data-security knowledge in nonsecurity patents. We show why organization matters in the data economy: data governance creates innovation and resilience when data-security expertise becomes reusable innovation capital.\n This paper has been accepted by Lin William Cong for the Special Issue on AI for Finance and Business Decisions.\n Funding: R. Mihet acknowledges generous financial support for this project from The Sandoz Family Foundation – Monique de Meuron Programme. Additional support was provided by the Swiss Finance Institute and the University of Lausanne for conference travel to present the research, and the University of Neuchâtel for open access publication costs.\n Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.05255 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Dynamic Contextual Pricing with Doubly Nonparametric Random Utility Models",
+      "authors": [
+        "Elynn Chen",
+        "Xi Chen",
+        "Lan Gao",
+        "Jiayu Li"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-11-30",
+      "doi": "10.1287/mnsc.2024.06457",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.06457?af=R",
+      "abstract": "In the evolving landscape of digital commerce, adaptive dynamic pricing strategies are essential for gaining a competitive edge. This paper introduces novel doubly nonparametric random utility models that eschew traditional parametric assumptions used in estimating consumer demand’s mean utility function and noise distribution. Existing nonparametric methods like multiscale distributional nearest neighbors (DNN and TDNN), initially designed for offline regression, face challenges in dynamic online pricing due to design limitations, such as the indirect observability of utility-related variables and the absence of uniform convergence guarantees. We address these challenges with new population equations that facilitate nonparametric estimation within decision-making frameworks and establish the first analytical results on the uniform convergence rates of DNN and TDNN, enhancing their applicability in dynamic environments. Our theoretical analysis confirms that the statistical learning rates for the mean utility function and noise distribution are minimax optimal. We also derive a regret bound that illustrates the critical interaction between model dimensionality and noise distribution smoothness, deepening our understanding of dynamic pricing under varied market conditions. These contributions offer substantial theoretical insights and practical tools for implementing effective, data-driven pricing strategies, advancing the theoretical framework of pricing models and providing robust methodologies for navigating the complexities of modern markets.\n This paper was accepted by Wolfram Wiesemann, data science.\n Funding: This research was supported in part by the National Science Foundation (NSF) under [Grant DMS-2412577] (E. Chen).\n Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.06457 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Factor Analysis for Large Nonstationary Panels with Endogenous Missingness and Applications to Causal Inference",
+      "authors": [
+        "Junting Duan",
+        "Markus Pelger",
+        "Ruoxuan Xiong"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-11-30",
+      "doi": "10.1287/mnsc.2024.07616",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.07616?af=R",
+      "abstract": "This paper studies the imputation and inference for large-dimensional nonstationary panel data with general missing observations. Our novel method, within-transform-principal component analysis (wi-PCA), transforms the data under endogenous missingness to remove nonstationarities and heterogeneous mean effects before estimating an approximate latent factor structure with PCA. This within-transformation is equivalent to estimating two-way nonstationary fixed effects separately from the latent factor structure. Our approach allows for one of the most general and broadly applicable models for data generation and missing patterns in the factor modeling literature. We provide entry-wise inferential theory for the values imputed with wi-PCA. The key application of wi-PCA is the estimation of counterfactuals on causal panels, where we allow for two-way endogenous treatment effects, time trends, and general latent confounders. In an empirical study of the liberalization of marijuana, we show that wi-PCA yields more accurate estimates of treatment effects and more credible economic conclusions compared with its two special cases of conventional difference-in-differences and PCA.\n This paper has been accepted by Will Cong for the Virtual Special Issue on AI for Finance and Business Decisions.\n Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.07616 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "When Good Products Fail: How False Positives Affect Usage of Novel Screening Technologies",
+      "authors": [
+        "Dinara Akchurina",
+        "Avi Goldfarb"
+      ],
+      "journal": "ManagementScience",
+      "publishedDate": "2026-11-30",
+      "doi": "10.1287/mnsc.2025.02654",
+      "sourceUrl": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2025.02654?af=R",
+      "abstract": "We examine how idiosyncratic product failures in the form of false-positive results affect the usage of novel screening technologies through both direct experience and social interactions. Screening technologies are frequently designed to detect high-consequence but low-probability events, which makes the technology’s benefits difficult to observe in the early stages of adoption. Our setting is a large-scale workplace screening initiative using rapid antigen tests (RATs) during the COVID-19 pandemic in Canada. At the time, RATs were a novel technology: inexpensive and fast, but with uncertain performance. Using rich data covering 200,271 individuals and more than one million tests, we analyze changes in propensity to screen after exposure to a false-positive result, either directly or through a coworker’s experience. Leveraging quasi-experimental variation in test outcomes, we find three main results. First, personally receiving a false positive leads to a persistent decline in screening. Second, indirect exposure to false positives through a coworker’s false positive decreases screening in smaller workplaces. Third, negative effects are significantly mitigated in workplaces that had recently experienced true positives, suggesting that salient local evidence of technology benefits offsets the perceived costs of failure. These findings suggest that rare but salient failures can reduce usage of novel screening technologies, even when such failures are predictable.\n This paper was accepted by Raphael Thomadsen, marketing.\n Funding: This work was supported by Social Sciences and Humanities Research Council of Canada.\n Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02654 .",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Adaptation through experience or description? Evidence from an experiment on efficient coding",
+      "authors": [
+        "Cary Frydman",
+        "Lawrence J. Jin"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:3eff50748bdf",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003793?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Cary Frydman, Lawrence J. Jin",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Balancing fairness: public evaluations of vertical, horizontal, and exchange equity in tax policy",
+      "authors": [
+        "Kim-Lee Tuxhorn",
+        "Jonathan Farrar",
+        "Eva K. Matthaei"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:0402201d4923",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004269?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Kim-Lee Tuxhorn, Jonathan Farrar, Eva K. Matthaei",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Centralized governance, household preferences and publicly provided education: Evidence from Vietnam",
+      "authors": [
+        "Somdeep Chatterjee",
+        "David Fielding",
+        "Manhar Manchanda"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:1fceccc27d52",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003951?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Somdeep Chatterjee, David Fielding, Manhar Manchanda",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Changing bodies changes minds—and behavior? An economist’s guide to embodiment interventions",
+      "authors": [
+        "Nina Rapoport"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:a72ccf5b2761",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S016726812600418X?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Nina Rapoport",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Corporate presence and charitable giving: Evidence from panel data on firms and nonprofits",
+      "authors": [
+        "Barış K. Yörük",
+        "Jonathan Oxley",
+        "Teresa D. Harrison"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:acce01d8895d",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004336?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Barış K. Yörük, Jonathan Oxley, Teresa D. Harrison",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Corrigendum to “Strategic priority-based course allocation” [Journal of Economic Behavior & Organization 226 (2024) 106701]",
+      "authors": [
+        "Antonio Romero-Medina",
+        "Matteo Triossi"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:a631ad9273c8",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004026?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Antonio Romero-Medina, Matteo Triossi",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Decomposing the ideological divide in perceptions of inequality: a signal detection approach",
+      "authors": [
+        "Hannah B. Waldfogel",
+        "Daniel J. Connolly",
+        "Eldar Shafir"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:42104b58e77f",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004245?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Hannah B. Waldfogel, Daniel J. Connolly, Eldar Shafir",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Echoes of hyperinflation: The link between past exposure and formation of expectations",
+      "authors": [
+        "Y. Emre Akgunduz",
+        "Seyit M. Cilasun",
+        "Ahmet Deryol",
+        "Semih Tumen"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:126a3180558b",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004002?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Y. Emre Akgunduz, Seyit M. Cilasun, Ahmet Deryol, Semih Tumen",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Expertise, signaling and learning in fish auctions",
+      "authors": [
+        "Ali Vergili",
+        "İsa Hafalır"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:5bf363051837",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004014?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Ali Vergili, İsa Hafalır",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Explosive diversification: Cartel adaptation to crackdowns in Mexico",
+      "authors": [
+        "Itzel De Haro",
+        "Erik Katovich"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:4279d5e86031",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004221?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Itzel De Haro, Erik Katovich",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "First in Line: The name order effect in top-down political selection",
+      "authors": [
+        "Junhao Chen"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:b18c257e82e3",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004300?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Junhao Chen",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Gender quotas, political selection, and violence. Evidence from high-incidence areas in Italy",
+      "authors": [
+        "Anna Laura Baraldi",
+        "Giovanni Immordino",
+        "Erasmo Papagni",
+        "Marco Stimolo"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:5a03313761f0",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004142?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Anna Laura Baraldi, Giovanni Immordino, Erasmo Papagni, Marco Stimolo",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "I Want My Country Back! British Euroscepticism after the Eastern European Enlargement",
+      "authors": [
+        "Edoardo Cefalà"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:b559d1ec4079",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003860?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Edoardo Cefalà",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Identifying the impact of exposure to armed conflict on individual preferences and field behavior: Evidence from Turkish draft Veterans",
+      "authors": [
+        "Arzu Kıbrıs",
+        "Resul Cesur",
+        "Neslihan Uler",
+        "Sadullah Yıldırım"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:98a604110dfa",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003999?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Arzu Kıbrıs, Resul Cesur, Neslihan Uler, Sadullah Yıldırım",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Individuals’ social concern and vaccine monopolist’s strategic incentives",
+      "authors": [
+        "Sumana Kundu",
+        "Rupayan Pal"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:7475686e4c04",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004312?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Sumana Kundu, Rupayan Pal",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Information frictions in job search and occupational segregation by gender",
+      "authors": [
+        "Jung Hyuk Lee"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:3947b914800f",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004294?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Jung Hyuk Lee",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Local economic shocks and entrepreneurship dynamics",
+      "authors": [
+        "Gabriel Rodríguez-Puello",
+        "Orsa Kekezi"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:32a13bc970ff",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S016726812600435X?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Gabriel Rodríguez-Puello, Orsa Kekezi",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Misperceiving the roots of inequality: Cross-country evidence from Europe",
+      "authors": [
+        "Victoria Hünewaldt",
+        "Paolo Brunori"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:434e2b514b98",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004166?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Victoria Hünewaldt, Paolo Brunori",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Mobility, coupled constraints, and equilibrium selection in a three-tier health system with two strategic layers",
+      "authors": [
+        "Federica Lanterna",
+        "Paolo Liberati",
+        "Pierluigi Vellucci"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:39d877349605",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004233?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Federica Lanterna, Paolo Liberati, Pierluigi Vellucci",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Monotonicity and the value of a language",
+      "authors": [
+        "Gustavo Bergantiños",
+        "Christian Trudeau"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:6f54f8aaadad",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004257?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Gustavo Bergantiños, Christian Trudeau",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Motivated beliefs under delayed uncertainty resolution",
+      "authors": [
+        "Charlotte Cordes",
+        "Jana Friedrichsen",
+        "Simeon Schudy"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:9edc1613e7a8",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003926?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Charlotte Cordes, Jana Friedrichsen, Simeon Schudy",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Narrating inflation: how german economic journalists explained post-covid price rises",
+      "authors": [
+        "Tobias Schmidt"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:aa0cde4fce00",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004531?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Tobias Schmidt",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Neutral news as a bridge to broader opinion exposure",
+      "authors": [
+        "Tereza Burýšková"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:1d585272b65e",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004476?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Tereza Burýšková",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Optimal culpability in research teams",
+      "authors": [
+        "Erika Dömötör",
+        "Zacharias Maniadis",
+        "Nikolas Tsakas"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:d8dac5db2b9d",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004324?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Erika Dömötör, Zacharias Maniadis, Nikolas Tsakas",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Predicting food waste from dynamic inconsistency",
+      "authors": [
+        "Alexander M. Danzer",
+        "Helen Zeidler"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:70546281e3f9",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003975?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Alexander M. Danzer, Helen Zeidler",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Revisiting the price elasticity of charitable giving: Meta-analysis of tax incentives and matching donations",
+      "authors": [
+        "Gwen-Jiro Clochard",
+        "Shubham Dey",
+        "Shusaku Sasaki",
+        "Taisuke Imai"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:c1e2b4fa6b37",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003938?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Gwen-Jiro Clochard, Shubham Dey, Shusaku Sasaki, Taisuke Imai",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "School timing, sleep, and adolescent behavior: Evidence from lottery-assigned start times",
+      "authors": [
+        "Nicolás A. Roig"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:27a8cfc0017b",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S016726812600394X?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Nicolás A. Roig",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Spillover effects of cooperative behaviour when switching tasks: the role of gender",
+      "authors": [
+        "Valeria Maggian",
+        "Ludovica Spinola"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:721fb6ecf90c",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004270?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Valeria Maggian, Ludovica Spinola",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Tantalus curse? Multigenerational persistence of welfare dependency in Switzerland",
+      "authors": [
+        "Tamara Erhardt",
+        "Melanie Häner-Müller",
+        "Christoph A. Schaltegger"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:2bc0bcdff2ef",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004208?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Tamara Erhardt, Melanie Häner-Müller, Christoph A. Schaltegger",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Tax audit expectation updating: Direct and indirect effects of an audit",
+      "authors": [
+        "Yulia Kuchumova",
+        "Suriya Kumacheva"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:b330af5d796c",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003987?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Yulia Kuchumova, Suriya Kumacheva",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "The EU Taxonomy in action: Sustainable finance regulation and investor preferences",
+      "authors": [
+        "Philipp Decke",
+        "Henning Cordes",
+        "Judith C. Schneider"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:14ef3d100772",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S016726812600421X?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Philipp Decke, Henning Cordes, Judith C. Schneider",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "The behavioral structure of one-shot cooperation in small and large groups",
+      "authors": [
+        "Simon Gächter",
+        "Diego Marino Fages"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:c3be82c62584",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004154?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Simon Gächter, Diego Marino Fages",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "The incidence and distributional effects of electric vehicle subsidies in China",
+      "authors": [
+        "Jing Liang",
+        "Chao Wang",
+        "Junji Xiao"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:ce34a8cef27f",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003604?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Jing Liang, Chao Wang, Junji Xiao",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "The puzzle of political ambition and prosociality",
+      "authors": [
+        "Alessandra Cassar",
+        "Jennifer Pate",
+        "Mary L. Rigdon"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:d6eb87aa005e",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004178?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Alessandra Cassar, Jennifer Pate, Mary L. Rigdon",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "The tailoring premium: AI design, behavioral engagement, and human capital formation",
+      "authors": [
+        "Jaime Polanco-Jiménez",
+        "Kristof De Witte"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:5f6e6056f159",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004130?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Jaime Polanco-Jiménez, Kristof De Witte",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "The use of armed conflict as a bargaining tool against unsophisticated opponents",
+      "authors": [
+        "Santiago Sánchez-Pagés",
+        "Anıl Yıldızparlak"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:9c2dc95ee14f",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003963?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Santiago Sánchez-Pagés, Anıl Yıldızparlak",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "University shocks and research productivity inequality: Evidence from the COVID-19 pandemic",
+      "authors": [
+        "Yuxiang Jiang",
+        "Ruijie Liu",
+        "Dominik Rösch",
+        "Cristian I. Tiu"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:b69dc3b02d37",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126003896?dgcid=rss_sd_all",
+      "abstract": "Publication date: December 2026Source: Journal of Economic Behavior & Organization, Volume 252Author(s): Yuxiang Jiang, Ruijie Liu, Dominik Rösch, Cristian I. Tiu",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "“Hot” and “Cold” punishment in public goods provision",
+      "authors": [
+        "Nanyin Yang",
+        "Sora Youn",
+        "Andy Cao",
+        "Catherine Eckel",
+        "Jinliang Liu",
+        "Phatchaya Piriyathanasak",
+        "Samuel Priestley"
+      ],
+      "journal": "JEBO",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:fdeb1d1f0c7d",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0167268126004191?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Journal of Economic Behavior & Organization, Volume 253Author(s): Nanyin Yang, Sora Youn, Andy Cao, Catherine Eckel, Jinliang Liu, Phatchaya Piriyathanasak, Samuel Priestley",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "A Better Cycle-Breaker for Direct Democracy?",
+      "authors": [
+        "Hans Gersbach",
+        "Rodrigo Casado Noguerales",
+        "Samuel Schenk"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:a4193b8d0c1c",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001648?dgcid=rss_sd_all",
+      "abstract": "Publication date: Available online 28 October 2026Source: Games and Economic BehaviorAuthor(s): Hans Gersbach, Rodrigo Casado Noguerales, Samuel Schenk",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "A Fenchel-Moreau conjugation-based approach for computing the pre-kernel/pre-nucleolus",
+      "authors": [
+        "Holger I. Meinhardt"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:687fa7ce052e",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S089982562600165X?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Holger I. Meinhardt",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "All-pay quality-bids in score procurement auctions",
+      "authors": [
+        "Dan Kovenock",
+        "Jingfeng Lu"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:7c4e1e17e207",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S089982562600179X?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Dan Kovenock, Jingfeng Lu",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Altruistic punishment as norm-signaling: A model and experimental evidence",
+      "authors": [
+        "Kiryl Khalmetski",
+        "Axel Ockenfels"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:cda695e577d9",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001740?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Kiryl Khalmetski, Axel Ockenfels",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "An experiment on social learning with information sequencing",
+      "authors": [
+        "Pëllumb Reshidi"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:c0693250fabb",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001685?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Pëllumb Reshidi",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Complexity of binary pattern public goods games",
+      "authors": [
+        "Matan Gilboa",
+        "Max Klimm",
+        "Maximilian J. Stahlberg"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:392f947f172f",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001909?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 162Author(s): Matan Gilboa, Max Klimm, Maximilian J. Stahlberg",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Constrained interactions and the evolution of conventions: An experimental analysis",
+      "authors": [
+        "Ennio Bilancini",
+        "Leonardo Boncinelli",
+        "Gergely Horváth",
+        "Lian Xue"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:693f640fa5c3",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001569?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Ennio Bilancini, Leonardo Boncinelli, Gergely Horváth, Lian Xue",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Cursed equilibria and Knightian uncertainty in a trading game",
+      "authors": [
+        "Jurek Preker"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:839f8fee4b3b",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001818?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Jurek Preker",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Does increasing inequality threaten social stability? Evidence from the lab",
+      "authors": [
+        "Fabrizio Adriani",
+        "Abigail Barr",
+        "Anna Hochleitner",
+        "Silvia Sonderegger"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:591ad000e49b",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001570?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Fabrizio Adriani, Abigail Barr, Anna Hochleitner, Silvia Sonderegger",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Equilibria and efficiency under random participation: Stochastic weighted congestion games with polynomial costs",
+      "authors": [
+        "Weicheng Wang",
+        "Xuan Vinh Doan",
+        "Bo Chen"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:97fe36fe8603",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001880?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 162Author(s): Weicheng Wang, Xuan Vinh Doan, Bo Chen",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Equity In Allocating Identical Objects Through Reserve Categories",
+      "authors": [
+        "Özgür Yılmaz"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:07e94dc4cfad",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001703?dgcid=rss_sd_all",
+      "abstract": "Publication date: Available online 2 December 2026Source: Games and Economic BehaviorAuthor(s): Özgür Yılmaz",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Equivalence and near-equivalence of solutions to principal-agent problems",
+      "authors": [
+        "Hector Chade",
+        "Jeroen Swinkels"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:eaa210a6669b",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001624?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Hector Chade, Jeroen Swinkels",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Experience-based pairwise comparison dynamics",
+      "authors": [
+        "Jiabin Wu"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:e2328b2103a9",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001478?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Jiabin Wu",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Flip-flopping and endogenous turnout",
+      "authors": [
+        "Alexandre Arnout"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:b231623ae3ae",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001843?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 162Author(s): Alexandre Arnout",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Implementation via political parties",
+      "authors": [
+        "Luis C. Corchón",
+        "Guadalupe Correa-Lopera"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:53f8cdc28a9d",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001661?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Luis C. Corchón, Guadalupe Correa-Lopera",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Many-to-many stable matching in large economies",
+      "authors": [
+        "Michael Greinecker",
+        "Karolina Vocke"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:7afe183740ce",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001855?dgcid=rss_sd_all",
+      "abstract": "Publication date: Available online 4 December 2026Source: Games and Economic BehaviorAuthor(s): Michael Greinecker, Karolina Vocke",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Multidimensional mechanism design and robust revenue maximization in multi-object auctions",
+      "authors": [
+        "Hiroyuki Adachi"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:edf979753f5d",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001806?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Hiroyuki Adachi",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Obvious strategy-proofness with respect to a partition",
+      "authors": [
+        "R. Pablo Arribillaga",
+        "Jordi Massó",
+        "Alejandro Neme"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:390d394e47ce",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001466?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): R. Pablo Arribillaga, Jordi Massó, Alejandro Neme",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "On the strategic benefits of diversity in teamwork and other aggregative games",
+      "authors": [
+        "Martin Kaae Jensen"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:a6a0f9ae9583",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001612?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Martin Kaae Jensen",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Optimal investment-based crowdfunding: Crowdblessing versus scale",
+      "authors": [
+        "Matthew Ellman",
+        "Sjaak Hurkens"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:ae13e69f8db2",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S089982562600148X?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Matthew Ellman, Sjaak Hurkens",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Orchestrating the distributive process: Baron and Ferejohn meet Tullock",
+      "authors": [
+        "Qiang Fu",
+        "Zenan Wu",
+        "Yuxuan Zhu"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:111794655e60",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001764?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Qiang Fu, Zenan Wu, Yuxuan Zhu",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Policy making with an informed opposition",
+      "authors": [
+        "Álvaro Delgado-Vega",
+        "Wioletta Dziuda",
+        "Antoine Loeper"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:519ab7f7ad05",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001673?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Álvaro Delgado-Vega, Wioletta Dziuda, Antoine Loeper",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Predicting cooperation with welfare maximization and trembles",
+      "authors": [
+        "David K. Levine"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:55febca29a9f",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001831?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 162Author(s): David K. Levine",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Rational planning and self consistency in decision problems with anticipatory emotions",
+      "authors": [
+        "Carlo Andreatta"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:8862f802ce25",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001739?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Carlo Andreatta",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Robust equilibria in cheap-talk games with fairly transparent motives",
+      "authors": [
+        "Jan-Henrik Steg",
+        "Elshan Garashli",
+        "Michael Greinecker",
+        "Christoph Kuzmics"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:51642365d2f4",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001727?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Jan-Henrik Steg, Elshan Garashli, Michael Greinecker, Christoph Kuzmics",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Secure and efficient networks",
+      "authors": [
+        "Oleh Stupak"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:8291dd1cc59a",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001454?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Oleh Stupak",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Sequential non-Bayesian persuasion",
+      "authors": [
+        "Yaron Azrieli",
+        "Rachana Das"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:46df1af5d206",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001788?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Yaron Azrieli, Rachana Das",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Single and multi-winner auctions with performance obligation",
+      "authors": [
+        "Marin Coerts",
+        "Florian Heine",
+        "Frank van Ommeren",
+        "Arjen van Witteloostuijn"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:870b1384b9f4",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001442?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Marin Coerts, Florian Heine, Frank van Ommeren, Arjen van Witteloostuijn",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Stochastic commitment in repeated games",
+      "authors": [
+        "Meichen Chen",
+        "Duozhe Li",
+        "Quan Wen"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:23c0b93e1775",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001752?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Meichen Chen, Duozhe Li, Quan Wen",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Strategy-proofness, Pareto efficiency, and sign proportionality in budget aggregation with strictly convex norm-induced preferences: An impossibility result",
+      "authors": [
+        "Xindi Bai",
+        "Genjiu Xu",
+        "Wenzhong Li"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:8cc91b6ad0fb",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S089982562600182X?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 162Author(s): Xindi Bai, Genjiu Xu, Wenzhong Li",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Strong Nash equilibria of core-selecting double auctions",
+      "authors": [
+        "Shuntaro Kawachi"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:4c906b4a8bc2",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001776?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Shuntaro Kawachi",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "The geometric adjudication of water rights in international rivers",
+      "authors": [
+        "Ricardo Martínez",
+        "Juan D. Moreno-Ternero"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:df2400e7c251",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001636?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Ricardo Martínez, Juan D. Moreno-Ternero",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "The impact of connectivity on the production and diffusion of knowledge",
+      "authors": [
+        "Gustavo Manso",
+        "Farzad Pourbabaee"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:9515b686cb3d",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001715?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Gustavo Manso, Farzad Pourbabaee",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "Two-Sided Fairness in Many-to-One Matching",
+      "authors": [
+        "Ayumi Igarashi",
+        "Naoyuki Kamiyama",
+        "Yasushi Kawase",
+        "Warut Suksompong",
+        "Hanna Sumita",
+        "Yu Yokoi"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:d8681a095c9f",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001867?dgcid=rss_sd_all",
+      "abstract": "Publication date: Available online 30 November 2026Source: Games and Economic BehaviorAuthor(s): Ayumi Igarashi, Naoyuki Kamiyama, Yasushi Kawase, Warut Suksompong, Hanna Sumita, Yu Yokoi",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    },
+    {
+      "title": "When should firms promote consumer learning? An experimental study",
+      "authors": [
+        "Eric Schmidbauer",
+        "Brock Stoddard",
+        "Lan Zhang"
+      ],
+      "journal": "GEB",
+      "publishedDate": "2026-12-06",
+      "doi": "hash:7f71bd69c926",
+      "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S0899825626001697?dgcid=rss_sd_all",
+      "abstract": "Publication date: January 2027Source: Games and Economic Behavior, Volume 161Author(s): Eric Schmidbauer, Brock Stoddard, Lan Zhang",
+      "rq": "",
+      "method": "",
+      "keyFinding": "",
+      "whyItMatters": "",
+      "isBehavioral": false,
+      "tags": []
+    }
+  ],
+  "journalOrder": [
+    "AER",
+    "QJE",
+    "JPE",
+    "Econometrica",
+    "REStud",
+    "AEJ-Applied",
+    "AEJ-Micro",
+    "AEJ-Policy",
+    "REStat",
+    "JEEA",
+    "EJ",
+    "NBER",
+    "ExpEcon",
+    "ManagementScience",
+    "JEBO",
+    "GEB",
+    "PsychScience",
+    "NatureHB",
+    "JExpPsychGen",
+    "AEJ-Macro",
+    "Other"
+  ],
+  "journalCounts": {
+    "ManagementScience": 11,
+    "JEBO": 38,
+    "GEB": 35
+  },
+  "feedDiagnostics": [
+    {
+      "journal": "AER",
+      "url": "https://www.aeaweb.org/journals/aer/issues/rss",
+      "status": 404,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "QJE",
+      "url": "https://academic.oup.com/rss/site_5504/3365.xml",
+      "status": 200,
+      "totalEntries": 15,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "JPE",
+      "url": "https://www.journals.uchicago.edu/action/showFeed?type=etoc&feed=rss&jc=jpe",
+      "status": 200,
+      "totalEntries": 24,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "REStud",
+      "url": "https://academic.oup.com/rss/site_5508/3369.xml",
+      "status": 200,
+      "totalEntries": 18,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "Econometrica",
+      "url": "https://onlinelibrary.wiley.com/action/showFeed?jc=14680262&type=etoc&feed=rss",
+      "status": 200,
+      "totalEntries": 17,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "AEJ-Applied",
+      "url": "https://www.aeaweb.org/journals/app/issues/rss",
+      "status": 404,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "AEJ-Micro",
+      "url": "https://www.aeaweb.org/journals/mic/issues/rss",
+      "status": 404,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "AEJ-Macro",
+      "url": "https://www.aeaweb.org/journals/mac/issues/rss",
+      "status": 404,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "AEJ-Policy",
+      "url": "https://www.aeaweb.org/journals/pol/issues/rss",
+      "status": 404,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "REStat",
+      "url": "https://direct.mit.edu/rest/pages/rss.xml",
+      "status": 404,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "JEEA",
+      "url": "https://academic.oup.com/rss/site_5523/3388.xml",
+      "status": 404,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "EJ",
+      "url": "https://academic.oup.com/rss/site_5488/3348.xml",
+      "status": 404,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "ExpEcon",
+      "url": "https://link.springer.com/search.rss?facet-journal-id=10683",
+      "status": 200,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "ManagementScience",
+      "url": "https://pubsonline.informs.org/action/showFeed?type=etoc&feed=rss&jc=mnsc",
+      "status": 200,
+      "totalEntries": 323,
+      "recentEntries": 13,
+      "error": ""
+    },
+    {
+      "journal": "JEBO",
+      "url": "https://rss.sciencedirect.com/publication/science/01672681",
+      "status": 200,
+      "totalEntries": 39,
+      "recentEntries": 39,
+      "error": ""
+    },
+    {
+      "journal": "GEB",
+      "url": "https://rss.sciencedirect.com/publication/science/08998256",
+      "status": 200,
+      "totalEntries": 35,
+      "recentEntries": 35,
+      "error": ""
+    },
+    {
+      "journal": "NBER",
+      "url": "https://nber.org/rss/new_working_papers.xml",
+      "status": 301,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "PsychScience",
+      "url": "https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=pssa&type=etoc&feed=rss",
+      "status": 200,
+      "totalEntries": 14,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "NatureHB",
+      "url": "https://www.nature.com/nathumbehav.rss",
+      "status": 200,
+      "totalEntries": 8,
+      "recentEntries": 0,
+      "error": ""
+    },
+    {
+      "journal": "JExpPsychGen",
+      "url": "https://www.apa.org/pubs/journals/xge/rss.xml",
+      "status": 404,
+      "totalEntries": 0,
+      "recentEntries": 0,
+      "error": ""
+    }
+  ]
+}
